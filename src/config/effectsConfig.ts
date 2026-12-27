@@ -51,5 +51,5 @@ export const sakuraConfig: SakuraConfig = {
 	},
 
 	// 层级，确保樱花在合适的层级显示
-	zIndex: 100,
+	zIndex: 1,
 };

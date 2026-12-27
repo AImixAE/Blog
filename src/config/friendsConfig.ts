@@ -24,7 +24,7 @@ export const friendsPageConfig: FriendsPageConfig = {
 export const friendsConfig: FriendLink[] = [
     {
         title: "猫猫的博客",
-        imgurl: "https://picui.ogmua.cn/s1/2026/08/13/6a7dd1f102cf5.webp",
+        imgurl: "/assets/images/friends/xhdndmm.jpg",
         desc: "冬天之所以那么冷是为了告诉大家身边人的温暖有多重要。",
         siteurl: "https://blog.xhdndmm.net",
         tags: ["Blog"],
