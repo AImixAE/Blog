@@ -10,9 +10,9 @@
 
 `He/Him` · `INFP-T` · `Pure Man`
 
-*Osu! 重度依赖玩家*
+_Osu! 重度依赖玩家_
 
-> *Simplicity is the key to happiness.*
+> _Simplicity is the key to happiness._
 
 </div>
 

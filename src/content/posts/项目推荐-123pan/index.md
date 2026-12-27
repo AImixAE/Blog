@@ -1,12 +1,12 @@
 ---
-title: '项目推荐: 123pan'
+title: "项目推荐: 123pan"
 published: 2026-08-13
-description: '一个使用极佳的123pan客户端哦!'
-image: ''
-tags: ['123pan']
-category: '项目推荐'
+description: "一个使用极佳的123pan客户端哦!"
+image: ""
+tags: ["123pan"]
+category: "项目推荐"
 draft: false
-lang: 'zh-CN'
+lang: "zh-CN"
 slug: xiang-mu-tui-jian-123pan
 ---
 
@@ -21,7 +21,10 @@ slug: xiang-mu-tui-jian-123pan
 > [!NOTE] 提醒
 > 这个项目是123pan的第三方客户端，并不是官方哦~
 >
-> 但效果可能比官方稍好一点叭 §(*￣▽￣*)§
+> 但效果可能比官方稍好一点叭 §(\*￣▽￣\*)§
+
+> [!WARNING] 注意
+> 这个项目已经停止维护，不建议使用。
 
 这个项目采用了 **Fluent UI** 的设计风格，拥有着比官方的electron客户端更好体验呢~
 
