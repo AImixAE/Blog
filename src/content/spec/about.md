@@ -1,71 +1,109 @@
+<div align="center">
+
+<img src="https://github.com/AImixAE/AImixAE/raw/refs/heads/main/stickers/猫猫.gif" width="128" alt="猫猫" />
+
 # 😉👋 Hi There~
+
+**𝔸𝕀𝕞𝕚𝕩𝔸𝔼 𝐍𝐲𝐚 𝐌𝐨𝐜𝐡𝐚 ꙳**
+
+一名朴实无华的喵娘喵~
+
+`He/Him` · `INFP-T` · `Pure Man`
+
+*Osu! 重度依赖玩家*
+
+> *Simplicity is the key to happiness.*
+
+</div>
+
+---
 
 ## ℹ️ 介绍
 
-我是 **𝔸𝕀𝕞𝕚𝕩𝔸𝔼 𝐍𝐲𝐚 𝐌𝐨𝐜𝐡𝐚 ꙳**, 一名朴实无华的喵娘喵~
+欢迎来到 **云墨**，这里是 **AImixAE（Nya Mocha）** 的个人博客。
 
-<img src="https://github.com/AImixAE/AImixAE/raw/refs/heads/main/stickers/猫猫.gif" alt="猫猫" width=128 />
+本喵喜欢折腾很多东西喵！好项目、插件推荐、技术笔记，还有生活里的小碎片，都会记录在这里。
 
-他 He/Him | INFP-T | Pure Man
+下面就让本喵来讲讲自己喜欢的东东喵~
 
-Bio: **𝑆𝑖𝑚𝑝𝑙𝑖𝑐𝑖𝑡𝑦 𝑖𝑠 𝑡ℎ𝑒 𝑘𝑒𝑦 𝑡𝑜 ℎ𝑎𝑝𝑝𝑖𝑛𝑒𝑠𝑠.**
+## 🖥️ 喜欢用的系统喵
 
-我喜欢很多东西喵! 下面就让本喵来讲讲喵!
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px">
+<a href="https://archlinux.org"><img src="https://img.shields.io/badge/ArchLinux-1793D1?style=for-the-badge&logo=archlinux&logoColor=FFFFFF" alt="ArchLinux" /></a>
+<a href="https://www.android.com"><img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" /></a>
+<a href="https://www.microsoft.com/windows"><img src="https://img.shields.io/badge/Windows%2011-0078D6?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+V2luZG93czwvdGl0bGU+PHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTAsMEgxMS4zNzdWMTEuMzcySDBaTTEyLjYyMywwSDI0VjExLjM3MkgxMi42MjNaTTAsMTIuNjIzSDExLjM3N1YyNEgwWm0xMi42MjMsMEgyNFYyNEgxMi42MjMiLz48L3N2Zz4=&logoColor=FFFFFF" alt="Windows 11" /></a>
+</div>
 
-喜欢用的系统喵:
+## 💻 喜欢用的语言喵
 
-![常用系统](badges/system.png)
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px">
+<a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
+<a href="https://flutter.dev"><img src="https://img.shields.io/badge/flutter-blue?style=for-the-badge&logo=flutter" alt="Flutter" /></a>
+<a href="https://godotengine.org"><img src="https://img.shields.io/badge/Godot-478CBB?style=for-the-badge&logo=godot-engine&logoColor=white" alt="Godot" /></a>
+<a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" /></a>
+<a href="https://www.cprogramming.com"><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" /></a>
+<a href="https://www.cplusplus.com"><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" /></a>
+<a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" /></a>
+</div>
 
+## 🎮 喜欢玩的游戏喵
 
-喜欢用的语言喵:
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px">
+<a href="https://osu.ppy.sh"><img src="https://img.shields.io/badge/osu-lazer-pink?style=for-the-badge&logo=osu&logoColor=pink" alt="osu!" /></a>
+<a href="https://df.qq.com"><img src="https://img.shields.io/badge/三角洲行动-000000?style=for-the-badge&logoColor=white" alt="三角洲行动" /></a>
+<a href="https://klbq.idreamsky.com"><img src="https://img.shields.io/badge/卡拉比丘-1f1f1f?style=for-the-badge&logoColor=white" alt="卡拉比丘" /></a>
+<a href="https://minecraft.net"><img src="https://img.shields.io/badge/Minecraft-111111?style=for-the-badge&logoColor=white" alt="Minecraft" /></a>
+<img src="https://img.shields.io/badge/暗区突围-无限-1f1f1f?style=for-the-badge&logoColor=white" alt="暗区突围" />
+<img src="https://img.shields.io/badge/Apex-1f1f1f?style=for-the-badge&logoColor=white" alt="Apex" />
+<a href="https://fn.gg"><img src="https://img.shields.io/badge/Fortnite-%23474747?style=for-the-badge&logo=Fortnite&logoColor=%2321EFFF" alt="Fortnite" /></a>
+</div>
 
-![常用语言](badges/languages.png)
+## 🐾 想要和本喵一起玩耍嘛喵？
 
-喜欢玩的游戏喵:
+<p align="center">本喵最喜欢和人在一起了喵！</p>
 
-![喜欢游戏](badges/games.png)
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px">
+<a href="https://t.me/AImixAE"><img src="https://img.shields.io/badge/Telegram-@AImixAE-666666?style=for-the-badge&logo=Telegram&logoColor=white&labelColor=000000" alt="Telegram" /></a>
+<a href="mailto:AImixAE@outlook.com"><img src="https://img.shields.io/badge/Email-AImixAE@outlook.com-666666?style=for-the-badge&logo=Gmail&logoColor=white&labelColor=000000" alt="Email" /></a>
+<a href="https://space.bilibili.com/118800004"><img src="https://img.shields.io/badge/Bilibili-AImixAE-666666?style=for-the-badge&logo=bilibili&logoColor=white&labelColor=000000" alt="Bilibili" /></a>
+<a href="https://github.com/AImixAE/AImixAE/raw/refs/heads/main/img/QQ.png"><img src="https://img.shields.io/badge/QQ-初音ミクへの愛-666666?style=for-the-badge&logo=QQ&logoColor=white&labelColor=000000" alt="QQ" /></a>
+</div>
 
-想要和本喵一起玩耍嘛喵?
- 本喵最喜欢和人在一起了喵!
+<p align="center">本喵的网站喵：</p>
 
-[![Telegram](https://img.shields.io/badge/Telegram-@AImixAE-666666?style=for-the-badge&logo=Telegram&logoColor=&labelColor=000000)](https://t.me/AImixAE)
-[![Email](https://img.shields.io/badge/Email-AImixAE@outlook.com-666666?style=for-the-badge&logo=Gmail&logoColor=&labelColor=000000)](mailto:AImixAE@outlook.com)
-[![Bilibili](https://img.shields.io/badge/Bilibili-AImixAE-666666?style=for-the-badge&logo=bilibili&logoColor=&labelColor=000000)](https://space.bilibili.com/118800004)
-[![QQ](https://img.shields.io/badge/QQ-初音ミクへの愛-666666?style=for-the-badge&logo=QQ&logoColor=&labelColor=000000)](https://github.com/AImixAE/AImixAE/raw/refs/heads/main/img/QQ.png)
-
-本喵的网站喵:
-
-[![NeoTeak](https://img.shields.io/badge/NeoTeak-green?style=for-the-badge)](https://NeoTeak.cn)
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px">
+<a href="https://neoteak.cn"><img src="https://img.shields.io/badge/云墨-neoteak.cn-green?style=for-the-badge" alt="云墨" /></a>
+<a href="https://github.com/NeoTeakTeam"><img src="https://img.shields.io/badge/NeoTeak-Organization-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="NeoTeak" /></a>
+</div>
 
 ## 📈 最近规划
 
-啥也木有...
+- 持续地为 [123panNextGen](https://github.com/123panNextGen) 做贡献
+- 偶尔写写博客，把折腾过的东西都记录下来喵~
 
-## 🐱 Github 详细信息
+## 🐱 GitHub 详细信息
 
-![Snack](https://github.com/AImixAE/AImixAE/raw/refs/heads/main/img/snack.svg)
+<div style="display:flex;justify-content:center">
+<img src="https://github.com/AImixAE/AImixAE/raw/refs/heads/main/img/snack.svg" alt="Snack" style="max-width:100%;height:auto" />
+</div>
+
+<div style="display:flex;justify-content:center">
+<a href="https://osu.ppy.sh/users/30907823" style="display:flex;max-width:100%"><img src="https://osu-sig.s23.moe/card?user=AImixAE&mode=std&animation=true&hue=200" alt="osu! signature card" style="width:420px;max-width:100%;height:auto" /></a>
+</div>
 
 ### 👀 Views
 
-[![:AImixAE](https://count.getloli.com/@:AImixAE?theme=booru-lewd)](https://github.com/AImixAE)
+<div style="display:flex;justify-content:center">
+<a href="https://github.com/AImixAE" style="display:flex;max-width:100%"><img src="https://count.getloli.com/@:AImixAE?theme=booru-lewd" alt="Views" style="max-width:100%;height:auto" /></a>
+</div>
 
 ### ➕ Contributions
 
-<!-- ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=AImixAE&theme=transparent&date_format=%5BY.%5Dn.j&locale=zh_Hans&hide_border=true) -->
+<p align="center">本喵的更多动态都在 GitHub 上喵~ 欢迎来逛逛！</p>
 
-<!-- ![Github Stats](https://github-readme-stats.vercel.app/api?username=AImixAE&&locale=cn&theme=transparent&show_icons=true&hide_border=true) -->
-
-<p align="center">
-    <!-- https://github.com/anuraghazra/github-readme-stats -->
-    <!-- rules: https://github.com/anuraghazra/github-readme-stats/blob/master/src/calculateRank.js -->
-    <img width="400" src="https://github-readme-stats.vercel.app/api?username=AImixAE&&locale=cn&theme=transparent&show_icons=true&hide_border=true" alt="profile stats" title="profile stats">
-    <!-- https://github.com/DenverCoder1/github-readme-streak-stats -->
-    <img width="400" src="https://github-readme-streak-stats.herokuapp.com?user=AImixAE&theme=transparent&date_format=%5BY.%5Dn.j&locale=zh_Hans&hide_border=true" alt="streak stats" title="streak stats" />
-    <p align="center">
-    <!-- https://github.com/Ashutosh00710/github-readme-activity-graph -->
-    <img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=AImixAE&theme=github-compact&hide_border=true&area=true&custom_title=Activity%20Graph" alt="activity graph" title="activity graph"/>
-</p>
-</p>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px">
+<a href="https://github.com/AImixAE"><img src="https://img.shields.io/badge/GitHub-AImixAE-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</div>
 
 ### 🐱 喵言喵语喵
 
@@ -79,8 +117,12 @@ Bio: **𝑆𝑖𝑚𝑝𝑙𝑖𝑐𝑖𝑡𝑦 𝑖𝑠 𝑡ℎ𝑒 𝑘𝑒�
 
 > 我从来没有玩过卡拉彼丘喵，我不是卡奴喵，不要捅我喵
 
-</details> 
+</details>
 
-喵喵喵?
+<div align="center">
 
-<img src="https://github.com/AImixAE/AImixAE/raw/refs/heads/main/stickers/手手.gif" width=128 />
+喵喵喵？
+
+<img src="https://github.com/AImixAE/AImixAE/raw/refs/heads/main/stickers/手手.gif" width="128" alt="手手" />
+
+</div>
