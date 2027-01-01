@@ -1,7 +1,7 @@
 allowBuilds:
   esbuild: true
   sharp: true
-  swup: set this to true or false
-  workerd: set this to true or false
+  swup: true
+  workerd: true
   
 packages: []
