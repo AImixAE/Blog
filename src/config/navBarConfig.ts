@@ -73,11 +73,11 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
         ]
     });
 
-    // 关于及其子菜单
+    // 更多及其子菜单
     links.push({
-        name: "关于",
+        name: "更多",
         url: "#",
-        icon: "material-symbols:info",
+        icon: "material-symbols:more",
         children: [
             // 打赏
             LinkPresets.Sponsor,
