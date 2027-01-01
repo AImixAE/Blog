@@ -46,6 +46,39 @@ export const booknavConfig: BooknavGroup[] = [
                 url: "https://vuejs.org",
                 desc: "一个渐进式 JavaScript 框架",
                 weight: 8
+            },
+            {
+                title: "Flutter",
+                url: "https://flutter.dev",
+                desc: "Google 出品的跨平台 UI 框架",
+                weight: 7
+            },
+            {
+                title: "Python",
+                url: "https://www.python.org",
+                desc: "简洁易学的通用编程语言",
+                weight: 6
+            }
+        ]
+    },
+    {
+        id: "ai",
+        name: "AI",
+        icon: "material-symbols:robot-2-outline-rounded",
+        desc: "AI 编程工具",
+        weight: 95,
+        items: [
+            {
+                title: "CommandCode",
+                url: "https://commandcode.ai",
+                desc: "终端里的 AI 编程助手",
+                weight: 10
+            },
+            {
+                title: "OpenCode",
+                url: "https://opencode.ai",
+                desc: "开源 AI 编程代理",
+                weight: 9
             }
         ]
     },
@@ -115,6 +148,21 @@ export const booknavConfig: BooknavGroup[] = [
         weight: 70,
         items: [
             
+        ]
+    },
+    {
+        id: "games",
+        name: "游戏",
+        icon: "material-symbols:sports-esports-outline-rounded",
+        desc: "摸鱼放松一下",
+        weight: 60,
+        items: [
+            {
+                title: "osu!",
+                url: "https://osu.ppy.sh",
+                desc: "免费的开源音乐节奏游戏",
+                weight: 10
+            }
         ]
     }
 ];
